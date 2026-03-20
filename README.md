@@ -3,7 +3,7 @@
 User → EC2 (Orchard CMS) → RDS (MySQL)
 
 ## EC2 Setup
-1. Launched Ubuntu EC2 instance (t2.micro)
+1. Launched Ubuntu EC2 instance (t3.micro)
 2. Installed dependencies:
    - .NET SDK
    - Nginx
@@ -26,12 +26,17 @@ User → EC2 (Orchard CMS) → RDS (MySQL)
 
 
 ## Connecting Orchard to RDS
-Connection string used:
-Server=<lab5-db.cto2osagobvb.eu-north-1.rds.amazonaws.com>;
-Port=3306;
-Database=orcharddb;
-Uid=admin;
-Pwd=<password>;
+Connection string used:  
+
+Server=<lab5-db.cto2osagobvb.eu-north-1.rds.amazonaws.com>  
+
+Port=3306; 
+
+Database=orcharddb; 
+
+Uid=admin; 
+
+
 Configured during Orchard setup screen.
 
 ## CRUD Operations
